@@ -83,7 +83,7 @@ climate-eda-gallery/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/yourusername/climate-eda-gallery.git
+git clone https://github.com/KirtanPatel2811/climate-eda-gallery.git
 cd climate-eda-gallery
 
 # 2. Install dependencies
